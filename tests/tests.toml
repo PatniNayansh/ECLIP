@@ -1,0 +1,714 @@
+[[stare]]
+id = "u3aw5w"
+site = "payerne"
+date = "2023-12-02"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "5pnw3p"
+site = "payerne"
+date = "2023-11-22"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "d4935i"
+site = "payerne"
+date = "2023-03-11"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "cxln4c"
+site = "mindelo"
+date = "2025-05-08"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "73814379-1c52-4103-aad5-71a17a3401f8"
+description = "added by doptest sample"
+
+[[stare]]
+id = "d5xrbk"
+site = "mindelo"
+date = "2024-04-28"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "73814379-1c52-4103-aad5-71a17a3401f8"
+description = "added by doptest sample"
+
+[[stare]]
+id = "61y7el"
+site = "mindelo"
+date = "2025-06-03"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "73814379-1c52-4103-aad5-71a17a3401f8"
+description = "added by doptest sample"
+
+[[stare]]
+id = "3a75m4"
+site = "leipzig"
+date = "2023-03-15"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "84cx56"
+site = "leipzig"
+date = "2022-08-29"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "pxmqsc"
+site = "leipzig"
+date = "2022-11-05"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "9mq5l4"
+site = "cluj"
+date = "2025-05-17"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "5d15cd3c-e9c5-4139-ba23-9d07e222fb41"
+description = "added by doptest sample"
+
+[[stare]]
+id = "rkeo28"
+site = "cluj"
+date = "2026-01-16"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "5d15cd3c-e9c5-4139-ba23-9d07e222fb41"
+description = "added by doptest sample"
+
+[[stare]]
+id = "rtuy8a"
+site = "cluj"
+date = "2025-10-26"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "5d15cd3c-e9c5-4139-ba23-9d07e222fb41"
+description = "added by doptest sample"
+
+[[stare]]
+id = "gtgtey"
+site = "payerne"
+date = "2022-01-15"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "eztanl"
+site = "vehmasmaki"
+date = "2022-01-18"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[stare]]
+id = "kv3siz"
+site = "vehmasmaki"
+date = "2024-01-17"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[stare]]
+id = "qskxqn"
+site = "vehmasmaki"
+date = "2024-08-23"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[stare]]
+id = "w1a051"
+site = "palaiseau"
+date = "2025-08-27"
+instrument_id = "wls400s"
+instrument_uuid = "455010e1-1c05-45ae-b695-e23bb67f7af0"
+description = "added by doptest sample"
+
+[[stare]]
+id = "3lgq1e"
+site = "palaiseau"
+date = "2025-08-18"
+instrument_id = "wls400s"
+instrument_uuid = "455010e1-1c05-45ae-b695-e23bb67f7af0"
+description = "added by doptest sample"
+
+[[stare]]
+id = "223vw1"
+site = "palaiseau"
+date = "2025-06-07"
+instrument_id = "wls400s"
+instrument_uuid = "455010e1-1c05-45ae-b695-e23bb67f7af0"
+description = "added by doptest sample"
+
+[[stare]]
+id = "68pimy"
+site = "leipzig"
+date = "2023-03-06"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "711dic"
+site = "mindelo"
+date = "2022-11-28"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "73814379-1c52-4103-aad5-71a17a3401f8"
+description = "added by doptest sample"
+
+[[stare]]
+id = "r4hn4c"
+site = "warsaw"
+date = "2025-04-19"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[stare]]
+id = "7y9slk"
+site = "lindenberg"
+date = "2024-10-07"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "4b31c245-e3b1-43f0-8584-606cfae58556"
+description = "added by doptest sample"
+
+[[stare]]
+id = "3bdatz"
+site = "lindenberg"
+date = "2024-09-14"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "4b31c245-e3b1-43f0-8584-606cfae58556"
+description = "added by doptest sample"
+
+[[stare]]
+id = "ulluou"
+site = "lindenberg"
+date = "2024-10-12"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "4b31c245-e3b1-43f0-8584-606cfae58556"
+description = "added by doptest sample"
+
+[[stare]]
+id = "pzq2sb"
+site = "potenza"
+date = "2024-04-10"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "hzrayr"
+site = "potenza"
+date = "2024-05-09"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "gsvrm8"
+site = "potenza"
+date = "2023-11-20"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "ncrr7n"
+site = "chennai"
+date = "2025-10-10"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "a93d1483-f107-42ff-951b-f2407544a912"
+description = "added by doptest sample"
+
+[[stare]]
+id = "fgraen"
+site = "chennai"
+date = "2026-02-19"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "a93d1483-f107-42ff-951b-f2407544a912"
+description = "added by doptest sample"
+
+[[stare]]
+id = "smegcf"
+site = "chennai"
+date = "2025-11-01"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "a93d1483-f107-42ff-951b-f2407544a912"
+description = "added by doptest sample"
+
+[[stare]]
+id = "vzytyp"
+site = "neumayer"
+date = "2025-05-04"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e166bb0b-5e92-46ce-adb8-73ed38ecc459"
+description = "added by doptest sample"
+
+[[stare]]
+id = "it0uqn"
+site = "neumayer"
+date = "2025-03-04"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e166bb0b-5e92-46ce-adb8-73ed38ecc459"
+description = "added by doptest sample"
+
+[[stare]]
+id = "i7x4n7"
+site = "neumayer"
+date = "2025-11-13"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e166bb0b-5e92-46ce-adb8-73ed38ecc459"
+description = "added by doptest sample"
+
+[[stare]]
+id = "rhug0t"
+site = "potenza"
+date = "2025-06-18"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "14iicc"
+site = "potenza"
+date = "2025-09-27"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "n89ub7"
+site = "potenza"
+date = "2025-07-13"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[stare]]
+id = "8fe73r"
+site = "punta-arenas"
+date = "2021-11-23"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "7n3ei7"
+site = "punta-arenas"
+date = "2021-08-27"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "rxppp6"
+site = "punta-arenas"
+date = "2021-07-07"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[stare]]
+id = "tbf0bt"
+site = "payerne"
+date = "2024-11-17"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "0mf2la"
+site = "payerne"
+date = "2026-02-06"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[stare]]
+id = "n72vvj"
+site = "neumayer"
+date = "2026-03-30"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e166bb0b-5e92-46ce-adb8-73ed38ecc459"
+description = "neumayer EMI case — exercises NoiseMaskMethod.INTENSITY_ONLY (Erdmann & Gasch 2026, Appendix D)"
+
+[stare.options]
+noise_mask_method = "intensity_only"
+
+[[wind]]
+id = "e583nj"
+site = "chilbolton"
+date = "2019-03-12"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "1e2e7dde-eda6-41e5-a946-751ce78262dd"
+description = "added by doptest sample"
+
+[[wind]]
+id = "3xqva1"
+site = "chilbolton"
+date = "2017-12-07"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "1e2e7dde-eda6-41e5-a946-751ce78262dd"
+description = "added by doptest sample"
+
+[[wind]]
+id = "yiy8sf"
+site = "warsaw"
+date = "2026-01-07"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[wind]]
+id = "kbsxzm"
+site = "leipzig"
+date = "2024-10-02"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "f6f3cee4-a801-4f41-82b3-7a7b6c46400c"
+description = "added by doptest sample"
+
+[[wind]]
+id = "k51s9f"
+site = "leipzig"
+date = "2022-06-22"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[wind]]
+id = "3e7uek"
+site = "melpitz"
+date = "2026-03-17"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[wind]]
+id = "cq25cd"
+site = "leipzig-lim"
+date = "2023-06-30"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e7570f66-95ea-4afb-9d4d-997520ef4b71"
+description = "added by doptest sample"
+
+[[wind]]
+id = "wjy8y2"
+site = "leipzig-lim"
+date = "2023-12-12"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e7570f66-95ea-4afb-9d4d-997520ef4b71"
+description = "added by doptest sample"
+
+[[wind]]
+id = "f4w3l8"
+site = "leipzig-lim"
+date = "2023-06-21"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e7570f66-95ea-4afb-9d4d-997520ef4b71"
+description = "added by doptest sample"
+
+[[wind]]
+id = "xad5ux"
+site = "palaiseau"
+date = "2018-08-11"
+instrument_id = "wls70"
+instrument_uuid = "d5ee0db6-ac96-4a04-911c-de4e122b5f0d"
+description = "added by doptest sample"
+
+[[wind]]
+id = "n8o207"
+site = "palaiseau"
+date = "2020-08-04"
+instrument_id = "wls70"
+instrument_uuid = "d5ee0db6-ac96-4a04-911c-de4e122b5f0d"
+description = "added by doptest sample"
+
+[[wind]]
+id = "aewct4"
+site = "palaiseau"
+date = "2016-09-01"
+instrument_id = "wls70"
+instrument_uuid = "d5ee0db6-ac96-4a04-911c-de4e122b5f0d"
+description = "added by doptest sample"
+
+[[wind]]
+id = "va2vn3"
+site = "payerne"
+date = "2024-07-13"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[wind]]
+id = "5ch4sf"
+site = "payerne"
+date = "2024-10-22"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[wind]]
+id = "thtssv"
+site = "punta-arenas"
+date = "2021-04-04"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[wind]]
+id = "c171f5"
+site = "punta-arenas"
+date = "2021-05-13"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[wind]]
+id = "s3kwlz"
+site = "punta-arenas"
+date = "2019-08-01"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[wind]]
+id = "94ksf4"
+site = "chilbolton"
+date = "2016-06-08"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "1e2e7dde-eda6-41e5-a946-751ce78262dd"
+description = "added by doptest sample"
+
+[[wind]]
+id = "d7gz4g"
+site = "chilbolton"
+date = "2018-05-20"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "1e2e7dde-eda6-41e5-a946-751ce78262dd"
+description = "added by doptest sample"
+
+[[wind]]
+id = "j07ppn"
+site = "chilbolton"
+date = "2017-08-27"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "1e2e7dde-eda6-41e5-a946-751ce78262dd"
+description = "added by doptest sample"
+
+[[wind]]
+id = "9v5sa4"
+site = "granada"
+date = "2020-04-09"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "eadafa59-ffa6-48de-a244-9e54a05b90eb"
+description = "added by doptest sample"
+
+[[wind]]
+id = "qiwdyd"
+site = "granada"
+date = "2020-07-06"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "eadafa59-ffa6-48de-a244-9e54a05b90eb"
+description = "added by doptest sample"
+
+[[wind]]
+id = "3ldqoy"
+site = "granada"
+date = "2020-09-02"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "eadafa59-ffa6-48de-a244-9e54a05b90eb"
+description = "added by doptest sample"
+
+[[wind]]
+id = "a456vd"
+site = "vehmasmaki"
+date = "2022-09-15"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[wind]]
+id = "vi5nlv"
+site = "vehmasmaki"
+date = "2022-06-19"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[wind]]
+id = "32qf2m"
+site = "vehmasmaki"
+date = "2024-07-03"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "af519eee-a2db-4a90-8cad-2a2fda5db201"
+description = "added by doptest sample"
+
+[[wind]]
+id = "skbjzo"
+site = "juelich"
+date = "2025-11-03"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "48bd7da0-35b9-4ffd-90d8-7a4de55b8fa6"
+description = "added by doptest sample"
+
+[[wind]]
+id = "h3xijh"
+site = "juelich"
+date = "2025-09-27"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "48bd7da0-35b9-4ffd-90d8-7a4de55b8fa6"
+description = "added by doptest sample"
+
+[[wind]]
+id = "4e0d4b"
+site = "mindelo"
+date = "2023-10-26"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "73814379-1c52-4103-aad5-71a17a3401f8"
+description = "added by doptest sample"
+
+[[wind]]
+id = "lpdytg"
+site = "warsaw"
+date = "2022-01-08"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[wind]]
+id = "kx7j0j"
+site = "warsaw"
+date = "2021-11-25"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[wind]]
+id = "8u8dv9"
+site = "warsaw"
+date = "2022-09-13"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[wind]]
+id = "evho8l"
+site = "cabauw"
+date = "2026-03-21"
+instrument_id = "wls200s"
+instrument_uuid = "dca88604-798e-4647-a44d-ec61ea412301"
+description = "added by doptest sample"
+
+[[wind]]
+id = "6fm3yt"
+site = "payerne"
+date = "2024-05-25"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[wind]]
+id = "sys6fp"
+site = "cabauw"
+date = "2026-02-05"
+instrument_id = "wls200s"
+instrument_uuid = "dca88604-798e-4647-a44d-ec61ea412301"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "2qkxbs"
+site = "invercargill"
+date = "2026-01-08"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "f6f3cee4-a801-4f41-82b3-7a7b6c46400c"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "wb3xbl"
+site = "potenza"
+date = "2025-07-28"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "31a1d1e9-694f-47bd-b6aa-9bc620673971"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "0jrcnh"
+site = "payerne"
+date = "2025-07-26"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "6strbi"
+site = "lindenberg"
+date = "2024-07-05"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "423d89c1-b511-4af7-ae15-7766f2076a66"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "4skkni"
+site = "leipzig-lim"
+date = "2024-02-29"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "e7570f66-95ea-4afb-9d4d-997520ef4b71"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "o9ucdl"
+site = "payerne"
+date = "2026-01-31"
+instrument_id = "wls200s"
+instrument_uuid = "a3c0f804-d91e-4966-9efb-aef54b9f2cd1"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "kmyrm2"
+site = "leipzig"
+date = "2023-03-06"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "be506991-71b2-4e17-a8b6-b157fe7bf80e"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "16qai8"
+site = "granada"
+date = "2020-12-15"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "eadafa59-ffa6-48de-a244-9e54a05b90eb"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "zdg3sl"
+site = "lindenberg"
+date = "2024-09-28"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "4b31c245-e3b1-43f0-8584-606cfae58556"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "8lyhfs"
+site = "warsaw"
+date = "2022-01-06"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "c8231fca-052b-4baa-a5e1-4963fb609801"
+description = "added by doptest sample"
+
+[[turbulence]]
+id = "u4q4mu"
+site = "chennai"
+date = "2025-01-11"
+instrument_id = "halo-doppler-lidar"
+instrument_uuid = "a93d1483-f107-42ff-951b-f2407544a912"
+description = "added by doptest sample"
