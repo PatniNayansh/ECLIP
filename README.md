@@ -1,5 +1,7 @@
 # Doppy – Doppler wind lidar processing
 
+> **Note:** This repository is an unofficial fork of [actris-cloudnet/doppy](https://github.com/actris-cloudnet/doppy) by Niko Leskinen / ACTRIS Cloudnet. It was created manually (rather than via GitHub's fork feature) to serve as the starting point for **ECLIP** — a framework currently under development.
+
 [![CI](https://github.com/actris-cloudnet/doppy/actions/workflows/ci.yml/badge.svg)](https://github.com/actris-cloudnet/doppy/actions/workflows/ci.yml)
 [![PyPI version](https://badge.fury.io/py/doppy.svg)](https://badge.fury.io/py/doppy)
 
