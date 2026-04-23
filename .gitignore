@@ -30,7 +30,9 @@ share/python-wheels/
 target/
 
 cache/
-/data/
+data/*
+!data/README.md
+!data/samples/
 *.db
 *.txt
 *.log
