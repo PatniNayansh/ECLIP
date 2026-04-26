@@ -35,6 +35,7 @@ data/*
 !data/samples/
 *.db
 *.txt
+!tests/eclip/fixtures/*.txt
 *.log
 
 *.speedscope.json
